@@ -2,7 +2,7 @@
 
 A really simple Godot project that uses [godot-distrho](https://github.com/nonameentername/godot-distrho/) and [godot-csound](https://github.com/nonameentername/godot-csound/) to build a simple synthesizer audio plugin.
 
-Currently works with **Godot 4.7 stable**.
+Currently works with **Godot 4.8 stable**.
 
 ## Images
 
